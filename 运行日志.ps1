@@ -2,7 +2,8 @@
 # 打开方式：双击 查看日志.cmd
 param(
     [switch]$Test,         # -Test：不弹窗，把最近一天的内容打印出来（检查用）
-    [string]$Snapshot      # -Snapshot 图片路径：窗口画成图片后自动关掉（检查用）
+    [string]$Snapshot,     # -Snapshot 图片路径：窗口画成图片后自动关掉（检查用）
+    [string]$Day           # -Day 2026-11-23：打开时直接选中这一天
 )
 
 $ErrorActionPreference = 'Continue'
@@ -153,6 +154,7 @@ $btnClean.Add_Click({
 
 $form.Add_Shown({
     Update-List
+    if ($Day) { $i = [array]::IndexOf($script:days, $Day); if ($i -ge 0) { $list.SelectedIndex = $i } }
     if ($Snapshot) {
         $form.Refresh(); [System.Windows.Forms.Application]::DoEvents()
         $bmp = New-Object System.Drawing.Bitmap($form.Width, $form.Height)

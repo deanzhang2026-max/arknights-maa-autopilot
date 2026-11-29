@@ -2,6 +2,8 @@
 
 每天早上电脑自己开机 → 拉起模拟器 → MAA 把日常全做完 → 关掉模拟器。人不用碰。
 
+演示视频：[B站 BV1221Vz7Ejn](https://www.bilibili.com/video/BV1221Vz7Ejn)
+
 在 [MAA](https://github.com/MaaAssistantArknights/MaaAssistantArknights)（明日方舟小助手）的基础上加了一层 Windows 脚本，解决"MAA 能做日常，但每天还得人去点开它"的问题。
 
 ## 能做什么
